@@ -1,0 +1,7 @@
+data/*.sqlite3
+data/pharmacy.sqlite3
+data/pharmacy.sqlite3-wal
+data/pharmacy.sqlite3-shm
+__pycache__/
+.pytest_cache/
+.env
